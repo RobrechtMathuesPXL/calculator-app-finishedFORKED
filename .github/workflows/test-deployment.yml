@@ -1,4 +1,4 @@
-name: test-deployment
+name: Test-deployment
 
 on:
   workflow_dispatch:
